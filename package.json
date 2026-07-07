@@ -1,7 +1,7 @@
 {
   "name": "gsm-firebase-bridge",
   "version": "1.0.0",
-  "description": "SIM900A HTTP bridge server to Firebase Realtime Database",
+  "description": "SIM900A bridge server to Firebase Realtime Database",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
